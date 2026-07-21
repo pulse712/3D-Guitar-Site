@@ -15,11 +15,14 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container">
-        <div className="header-row">
-          <a className="logo" href="#">
+        <div className="header-top-row">
+          {/* Logo box — neon bordered, top-left */}
+          <a className="logo-box" href="#">
             <span className="logo-main">GALAXY</span>
-            <span className="logo-sub">GUITAR PRODUCTS USA®</span>
+            <span className="logo-line2">GUITAR</span>
+            <span className="logo-line3">PRODUCTS USA®</span>
           </a>
+
           <button
             type="button"
             className="nav-toggle"
@@ -29,14 +32,16 @@ export default function Header() {
           >
             <span /><span /><span />
           </button>
-          <nav className={`main-nav ${open ? 'open' : ''}`} aria-label="Primary">
-            {LINKS.map((link) => (
-              <a key={link} className="chrome-tab" href="#">
-                {link}
-              </a>
-            ))}
-          </nav>
         </div>
+
+        {/* Nav bar sits below logo row */}
+        <nav className={`main-nav ${open ? 'open' : ''}`} aria-label="Primary">
+          {LINKS.map((link) => (
+            <a key={link} className="chrome-tab" href="#">
+              {link}
+            </a>
+          ))}
+        </nav>
       </div>
     </header>
   )

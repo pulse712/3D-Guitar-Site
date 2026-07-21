@@ -2,7 +2,7 @@ import { useRef, useMemo } from 'react'
 import { useFrame } from '@react-three/fiber'
 import * as THREE from 'three'
 
-const COUNT = 8000
+const COUNT = 1800
 
 export default function StarParticles({ mouse }) {
   const ref = useRef()
@@ -21,7 +21,7 @@ export default function StarParticles({ mouse }) {
       positions[i * 3 + 1] = radius * Math.sin(phi) * Math.sin(theta)
       positions[i * 3 + 2] = radius * Math.cos(phi) - 30
 
-      sizes[i] = Math.random() * 2.5 + 0.4
+      sizes[i] = Math.random() * 1.2 + 0.2
       phases[i] = Math.random() * Math.PI * 2
     }
 
@@ -66,7 +66,7 @@ export default function StarParticles({ mouse }) {
             vec4 mvPosition = modelViewMatrix * vec4(pos, 1.0);
             gl_Position = projectionMatrix * mvPosition;
             gl_PointSize = aSize * uPixelRatio * (280.0 / -mvPosition.z);
-            vAlpha = 0.35 + 0.65 * (0.5 + 0.5 * sin(uTime * 1.8 + aPhase));
+            vAlpha = 0.2 + 0.4 * (0.5 + 0.5 * sin(uTime * 1.8 + aPhase));
           }
         `}
         fragmentShader={`

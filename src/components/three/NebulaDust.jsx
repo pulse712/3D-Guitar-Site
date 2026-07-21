@@ -5,7 +5,7 @@ export default function NebulaDust() {
   const ref = useRef()
 
   const positions = useMemo(() => {
-    const count = 1200
+    const count = 400
     const arr = new Float32Array(count * 3)
     for (let i = 0; i < count; i++) {
       arr[i * 3] = (Math.random() - 0.5) * 160
@@ -26,7 +26,7 @@ export default function NebulaDust() {
       <bufferGeometry>
         <bufferAttribute attach="attributes-position" count={positions.length / 3} array={positions} itemSize={3} />
       </bufferGeometry>
-      <pointsMaterial size={0.35} color="#ec4899" transparent opacity={0.08} sizeAttenuation depthWrite={false} />
+      <pointsMaterial size={0.25} color="#ec4899" transparent opacity={0.04} sizeAttenuation depthWrite={false} />
     </points>
   )
 }

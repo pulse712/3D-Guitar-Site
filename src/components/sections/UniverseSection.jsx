@@ -1,22 +1,19 @@
+// Product image URLs — these match the reference screenshots (guitar/finger images)
 const CARDS = [
   {
-    num: 'FT-1 Professional',
-    title: 'Finger Protectors & Extensions',
-    desc: 'Medical-grade protection engineered for injured musicians, adaptive players, and field-grade grip.',
-    cta: 'Shop Now',
-    accent: true,
+    img: 'https://galaxy-luxe-starfield.lovable.app/assets/guitar-red-CjXWUUge.png',
+    label: 'Finger Protectors & Extensions',
+    alt: 'Galaxy FT-1 finger protector on guitar strings',
   },
   {
-    num: 'Signature Series',
-    title: 'Custom Guitars',
-    desc: 'Handbuilt bodies, hand-selected tonewoods, personalized inlays. Configured to your exact spec.',
-    cta: 'Shop Now',
+    img: 'https://galaxy-luxe-starfield.lovable.app/assets/hero-guitar-CGKPs3-i.png',
+    label: 'Custom Guitars',
+    alt: 'Galaxy custom sunburst electric guitar',
   },
   {
-    num: 'Atelier Collection',
-    title: 'More Guitars',
-    desc: 'Twenty-four in-stock builds spanning flame maple, quilt, carbon fiber, and meteorite inlay.',
-    cta: 'Shop Now',
+    img: 'https://galaxy-luxe-starfield.lovable.app/assets/guitar-red-CjXWUUge.png',
+    label: 'More Guitars',
+    alt: 'Galaxy more guitars collection',
   },
 ]
 
@@ -24,16 +21,15 @@ export default function UniverseSection() {
   return (
     <section className="section universe">
       <div className="container">
-        <p className="section-label">01 — The Universe</p>
-        <h2 className="section-title">Plug it in. Rock your universe.</h2>
-        <div className="card-grid three">
+        <div className="product-card-grid">
           {CARDS.map((card) => (
-            <article key={card.title} className={`glass-card ${card.accent ? 'accent' : ''}`}>
-              <p className="card-num">{card.num}</p>
-              <h3>{card.title}</h3>
-              <p>{card.desc}</p>
-              <a href="#" className="card-cta">{card.cta}</a>
-            </article>
+            <div key={card.label} className="product-card">
+              <div className="product-card-img-wrap">
+                <img src={card.img} alt={card.alt} className="product-card-img" />
+              </div>
+              <a href="#" className="btn shop-now-btn">SHOP NOW</a>
+              <p className="product-card-label">{card.label}</p>
+            </div>
           ))}
         </div>
       </div>

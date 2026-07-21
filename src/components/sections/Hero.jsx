@@ -2,25 +2,20 @@ const HERO_IMG = 'https://galaxy-luxe-starfield.lovable.app/assets/hero-guitar-C
 
 export default function Hero() {
   return (
-    <section className="hero section">
-      <div className="container hero-grid">
+    <section className="hero">
+      <div className="hero-inner">
+
+        {/* Top-right celebration text */}
         <div className="hero-copy">
-          <p className="kicker">Est. 1996 · United States of America</p>
-          <h1>
-            Celebrating
-            <span className="hero-years">30 Years</span>
-            Of Excellence
-          </h1>
-          <p className="hero-tagline">Serving Musicians Worldwide.</p>
-          <p className="hero-desc">
-            Custom-designed guitars, professional FT-1 finger protection, and specialized
-            services for players on every continent.
+          <p className="hero-celebrating">
+            <em>Celebrating</em>
           </p>
-          <div className="hero-cta">
-            <a className="btn primary" href="#">Shop Guitars</a>
-            <a className="btn ghost" href="#">Finger Protectors</a>
-          </div>
+          <p className="hero-years-line">30 Years Of Excellence!</p>
+          <p className="hero-tagline">Serving Musicians Worldwide.</p>
+          <div className="hero-flag" aria-label="United States flag">🇺🇸</div>
         </div>
+
+        {/* Centered guitar with glow */}
         <div className="hero-visual">
           <div className="hero-glow" />
           <img
