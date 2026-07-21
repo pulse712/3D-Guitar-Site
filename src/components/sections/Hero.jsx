@@ -1,4 +1,4 @@
-const HERO_IMG = 'https://galaxy-luxe-starfield.lovable.app/assets/hero-guitar-CGKPs3-i.png'
+const HERO_IMG = '/guitar-sunburst.png'
 
 export default function Hero() {
   return (

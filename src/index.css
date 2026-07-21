@@ -475,6 +475,41 @@ body {
   font-style: italic;
 }
 
+/* Auto-scrolling gallery strip */
+.gallery-strip {
+  overflow: hidden;
+  margin-top: 2.5rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid rgba(94,231,255,0.1);
+  border-bottom: 1px solid rgba(94,231,255,0.1);
+}
+
+.gallery-track {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+.gallery-strip:hover .gallery-track {
+  animation-play-state: paused;
+}
+
+.gallery-thumb {
+  width: 200px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid rgba(94,231,255,0.15);
+  flex-shrink: 0;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.gallery-thumb:hover {
+  transform: scale(1.06);
+  border-color: rgba(94,231,255,0.5);
+}
+
 /* Shipping */
 .shipping-flag {
   font-size: 3rem;

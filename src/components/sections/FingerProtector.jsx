@@ -1,4 +1,4 @@
-const GUITAR_IMG = 'https://galaxy-luxe-starfield.lovable.app/assets/guitar-red-CjXWUUge.png'
+const GUITAR_IMG = '/ft1-ultra.jpg'
 
 const FEATURES = [
   { icon: '♪', title: 'Musicians', desc: 'Faster fret transitions, callus-free practice, cleaner tone.' },
